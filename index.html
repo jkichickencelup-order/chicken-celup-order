@@ -43,7 +43,7 @@ h2{margin:16px 10px 6px;color:#d62828;font-size:17px}
 .info{margin:14px 10px 0}.cat{background:#fff3cd;border:1px solid #f0c36d;border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.5}.cat a,.kontak a{color:#d62828;font-weight:bold}
 .kontak{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.1);padding:10px 12px;margin-top:10px;font-size:13px;line-height:1.5}.kontak .ic{text-decoration:none;white-space:nowrap;border:1px solid #d62828;border-radius:12px;padding:1px 8px;font-size:12px}
 .soc{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.soc a{flex:1 1 45%;text-align:center;text-decoration:none;font-size:12px;border:1px solid #d62828;border-radius:8px;padding:7px 4px}
-#toast{position:fixed;left:50%;bottom:60px;transform:translateX(-50%);background:#d62828;color:#fff;padding:10px 16px;border-radius:20px;font-size:14px;font-weight:bold;display:none;z-index:20;box-shadow:0 2px 8px rgba(0,0,0,.3);max-width:90%;text-align:center}
+#toast{position:fixed;left:50%;bottom:60px;transform:translateX(-50%);background:#1f1f1f;color:#ffd60a;border:2px solid #ffd60a;padding:10px 16px;border-radius:20px;font-size:14px;font-weight:bold;display:none;z-index:20;box-shadow:0 4px 14px rgba(0,0,0,.45);max-width:90%;text-align:center}
 footer{text-align:center;font-size:11px;color:#777;padding:16px 10px 70px}
 @media(max-width:560px){.grid{grid-template-columns:repeat(3,1fr);gap:6px;padding:0 6px}.card img{aspect-ratio:1/1}.b{padding:5px 5px 6px}.n{font-size:11px}.p{font-size:11.5px}
 .opt button{font-size:9px;padding:3px 0}.card select{font-size:10px;padding:2px}.q button{width:24px;height:24px;font-size:14px}.q span{font-size:12px}h2{font-size:15px;margin:12px 8px 5px}}
@@ -73,14 +73,9 @@ h2{scroll-margin-top:50px}#form,#info{scroll-margin-top:8px}
 #bn a.on{color:#d62828;font-weight:bold}#bn a.on i{background:#fde2e2}
 #bn b{position:absolute;top:3px;left:50%;margin-left:8px;background:#d62828;color:#fff;border-radius:9px;font-size:10px;min-width:18px;height:18px;line-height:18px;text-align:center;padding:0 4px;display:none}
 #toast{bottom:136px}footer{padding-bottom:16px}
-#inst{display:none;margin:10px 12px 0;padding:10px 12px;border-radius:14px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12);font-size:13px;align-items:center;gap:10px}
-#inst img{width:40px;height:40px;border-radius:10px;flex:none}#inst div{flex:1;line-height:1.35}
-#inst button{border:0;background:#d62828;color:#fff;font-weight:bold;border-radius:18px;padding:8px 14px;font-size:13px;cursor:pointer}
-#inst .x{background:none;color:#999;padding:4px 6px;font-size:18px}
 @media(max-width:560px){header{padding:7px 10px;padding-top:calc(7px + env(safe-area-inset-top));gap:9px}header .lg{width:34px;height:34px;font-size:19px}h1{font-size:16px}header p{font-size:10px}#bn{height:calc(54px + env(safe-area-inset-bottom))}#bn a{font-size:10px;gap:1px}#bn a i{font-size:18px;padding:1px 14px}#bar{bottom:calc(60px + env(safe-area-inset-bottom));padding:8px 10px}#toast{bottom:120px}#scr{padding-bottom:130px}}
 </style></head><body>
 <header><div class="lg">🍗</div><div><h1>Chicken Celup Adipura</h1><p>Menu &amp; Harga Offline · Ciwastra / Bumi Adipura, Bandung</p></div></header><div id="scr">
-<div id="inst"><img src="icon-192.png" alt=""><div><b>Pasang di HP</b><br>Buka menu seperti aplikasi, langsung dari layar utama.</div><button type="button" id="instb">Pasang</button><button type="button" class="x" id="instx" aria-label="Tutup">×</button></div>
 <div id="promo5" style="margin:10px 12px 4px;padding:12px 14px;border-radius:16px;background:linear-gradient(135deg,#ffd60a,#ffb703);border:3px dashed #d62828;text-align:center;color:#7a0000;box-shadow:0 4px 12px rgba(0,0,0,.15);animation:pz 1.6s ease-in-out infinite"><div style="font-size:22px;font-weight:900;line-height:1.2;letter-spacing:.3px">🎁 GRATIS 1 Chicken Celup + Nasi!</div><div style="font-size:15px;font-weight:700;margin-top:4px">Setiap <span style="background:#d62828;color:#fff;padding:1px 8px;border-radius:8px">5x pesan</span> lewat website ini</div><div style="font-size:12px;margin-top:6px;color:#5a0000">Pakai No. WhatsApp yang sama setiap pesan, hitungan otomatis. Berlaku mulai 9 Desember 2026.</div></div><style>@keyframes pz{0%,100%{transform:scale(1)}50%{transform:scale(1.02)}}</style>
 <nav id="nav"></nav><main id="menu"></main>
 <section id="form"><h2 style="margin:0 0 6px">📝 Form Pesanan</h2><div id="list"><i>Belum ada menu dipilih.</i></div><div class="tot" id="tot">Total: Rp0</div><div class="note" style="display:block;margin-top:8px">🍗 <b>Catatan:</b> Pilihan bagian ayam (Paha Atas, Paha Bawah, Dada, Sayap) akan <b>dikonfirmasi ulang ketersediaannya</b> oleh toko melalui WhatsApp.</div>
@@ -149,9 +144,5 @@ var f=document.getElementById("form").offsetTop,i=document.getElementById("info"
 s.addEventListener("scroll",function(){clearTimeout(act.t);act.t=setTimeout(act,60)});window.addEventListener("load",act);window.addEventListener("resize",act);act()})();
 /* Pasang sebagai aplikasi (PWA) */
 (function(){if("serviceWorker"in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
-var ev=null,box=document.getElementById("inst"),st=window.matchMedia("(display-mode: standalone)").matches||navigator.standalone;
-function hide(){box.style.display="none";try{localStorage.setItem("cc_inst_x","1")}catch(e){}}
-window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();ev=e;if(!st&&!localStorage.getItem("cc_inst_x"))box.style.display="flex"});
-document.getElementById("instb").onclick=function(){if(ev){ev.prompt();ev.userChoice.then(function(){ev=null;box.style.display="none"})}};
-document.getElementById("instx").onclick=hide;window.addEventListener("appinstalled",function(){box.style.display="none"})})();
+window.addEventListener("beforeinstallprompt",function(e){e.preventDefault()});})();
 </script></body></html>
