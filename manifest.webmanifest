@@ -1,0 +1,16 @@
+{
+  "name": "Chicken Celup Adipura - Menu Order",
+  "short_name": "Chicken Celup",
+  "description": "Pesan Chicken Celup Adipura langsung lewat WhatsApp.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff8ef",
+  "theme_color": "#d62828",
+  "lang": "id",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
